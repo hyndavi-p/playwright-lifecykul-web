@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Playwright reports and test artifacts
+reports/
+test-results/
+playwright-report/
+blob-report/
+
+# Playwright browser binaries
+playwright/.cache/
+
+# VS Code settings
+.vscode/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Session / authentication files
+storage_state/
+auth.json
+session.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
